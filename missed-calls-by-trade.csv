@@ -1,11 +1,11 @@
 trade,listings,listings_with_bad_review,listings_with_unreached_review,listings_at_50_review_limit,bad_reviews,unreached_reviews,unreached_pct_of_bad_reviews,listings_pct_with_unreached_of_those_with_bad
-Landscapers,100,68,32,2,542,65,12.0,47.1
-Roofers,100,53,24,2,398,46,11.6,45.3
-Electricians,100,56,27,4,432,46,10.6,48.2
+Landscapers,100,68,31,2,542,62,11.4,45.6
+Roofers,100,53,22,2,398,41,10.3,41.5
 Dock builders,92,42,9,0,129,13,10.1,21.4
-Pest control,100,52,29,12,1062,77,7.3,55.8
-Handymen,100,46,16,0,333,23,6.9,34.8
-Mobile detailers,100,42,7,0,210,14,6.7,16.7
-House cleaners,100,70,23,1,667,44,6.6,32.9
-HVAC,100,58,27,8,849,55,6.5,46.6
-Plumbers,100,73,34,13,1309,69,5.3,46.6
+Electricians,100,56,24,4,432,40,9.3,42.9
+Handymen,100,46,16,0,333,22,6.6,34.8
+Mobile detailers,100,42,7,0,210,13,6.2,16.7
+HVAC,100,58,27,8,849,52,6.1,46.6
+House cleaners,100,70,22,1,667,40,6.0,31.4
+Pest control,100,52,25,12,1062,60,5.6,48.1
+Plumbers,100,73,34,13,1309,67,5.1,46.6
